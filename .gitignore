@@ -1,0 +1,36 @@
+# simulation outputs
+*.trees
+*.trees.tsz
+*.tsz
+*.vcf
+*.vcf.gz
+*.bcf
+*.tbi
+*.npz
+*.npy
+
+# results, data, logs
+data/
+results/
+output/
+logs/
+*.log
+*.out
+*.err
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Snakemake
+.snakemake/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
